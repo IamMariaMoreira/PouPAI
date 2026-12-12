@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PoupaAí - Criar/ Editar </title>
+
+    <link rel="stylesheet" href="css/criar caixinha.css">
+    <script src="js/criar caixinha.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>💰 Criar/ Editar </h1>
+        <p>Defina sua meta e organize suas economias!</p>
+    </header>
+
+    <main>
+
+        <section class="formulario-caixinha">
+
+            <form id="formCaixinha">
+
+                <fieldset>
+
+                    <legend>🎯 Informações da Caixinha</legend>
+
+                    <!-- IDENTIFICAÇÃO DA CAIXINHA -->
+                    <input
+                        type="hidden"
+                        id="idCaixinha"
+                        name="idCaixinha"
+                    >
+
+                    <!-- NOME -->
+                    <label for="nome">Nome da caixinha:</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Ex: Comprar um computador"
+                        required
+                    >
+
+                    <br><br>
+
+                    <!-- META -->
+                    <label for="meta">Valor da meta (R$):</label>
+
+                    <input
+                        type="number"
+                        id="meta"
+                        name="meta"
+                        placeholder="Ex: 3000"
+                        min="0.01"
+                        step="0.01"
+                        required
+                    >
+
+                    <br><br>
+
+                    <!-- VALOR GUARDADO -->
+                    <label for="valorInicial">Valor guardado (R$):</label>
+
+                    <input
+                        type="number"
+                        id="valorInicial"
+                        name="valorInicial"
+                        placeholder="Digite quanto deseja guardar"
+                        min="0"
+                        step="0.01"
+                        value="0"
+                        required
+                    >
+
+                    <br><br>
+
+                    <!-- BOTÕES -->
+                    <button type="submit" id="botaoSalvar">
+                        💾 Salvar Caixinha
+                    </button>
+
+                    <button type="reset">
+                        Limpar campos
+                    </button>
+
+                    <a href="investimentos.html">
+                        <button type="button">
+                            ↩️ Cancelar
+                        </button>
+                    </a>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+        <br>
+
+        <!-- ORIENTAÇÃO -->
+        <section>
+            <fieldset>
+                <legend>💡 Dica</legend>
+
+                <p>
+                    Você pode alterar o nome, a meta e o valor guardado
+                    da sua caixinha quando necessário.
+                </p>
+            </fieldset>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <nav>
+            <a href="index.html">🏠 Início</a> |
+            <a href="extrato.html">📄 Extrato</a> |
+            <a href="adicionar-gasto.html">➕ Adicionar</a> |
+            <a href="investimentos.html">📈 Investimentos</a>
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>

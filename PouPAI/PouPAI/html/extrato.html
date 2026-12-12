@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>PoupaAí - Extrato</title>
+
+
+    <link rel="stylesheet" href="css/extrato.css">
+    <script src="js/extrato.js" defer></script>
+
+
+    <!-- Biblioteca para criar gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+
+</head>
+
+
+<body>
+
+
+    <header>
+        <h1>📋 Extrato</h1>
+        <p>Acompanhe suas despesas e organize seu dinheiro.</p>
+    </header>
+
+
+    <main>
+
+
+        <!-- EXTRATO DE GASTOS -->
+        <section>
+
+
+            <h2>Seus gastos</h2>
+
+
+            <div id="lista-gastos">
+
+
+                <p>Nenhum gasto cadastrado.</p>
+
+
+            </div>
+
+
+        </section>
+
+
+        <br>
+
+
+        <!-- GRÁFICOS -->
+        <section>
+
+
+            <h2>📊 Gráficos financeiros</h2>
+
+
+            <p>Visualize suas despesas por períodos mensais.</p>
+
+
+            <!-- OPÇÕES DE PERÍODO -->
+            <div class="periodos">
+
+ <button onclick="mostrarGrafico('mes')">
+                    Mês
+                </button>
+
+   </div>
+
+
+            <!-- TÍTULO DO GRÁFICO -->
+            <h3 id="titulo-grafico">Gastos do mês</h3>
+
+
+            <!-- GRÁFICO -->
+            <div class="grafico">
+
+
+                <canvas id="graficoGastos"></canvas>
+
+
+            </div>
+
+
+            <p id="total-periodo">
+                Total de despesas: R$ 0,00
+            </p>
+
+
+        </section>
+
+
+    </main>
+
+
+    <br>
+
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <footer>
+
+
+        <nav>
+            <a href="index.html">🏠 Início</a> |
+            <a href="extrato.html">📋 Extrato</a> |
+            <a href="adicionar-gasto.html">➕ Adicionar</a> |
+            <a href="investimentos.html">📈 Investimentos</a>
+        </nav>
+
+
+    </footer>
+
+
+</body>
+</html>
+

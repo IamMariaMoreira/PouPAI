@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>Adicionar Gastos</title>
+
+
+    <link rel="stylesheet" href="css/gastos.css">
+    <script src="js/gastos.js" defer></script>
+</head>
+
+
+<body>
+
+
+    <main>
+
+
+        <h1>Adicionar Gastos</h1>
+
+
+        <p controle>Controle seu dinheiro e organize suas despesas.</p>
+
+
+        <!-- SALDOS -->
+        <section class="saldos">
+
+
+            <!-- SALDO INICIAL -->
+            <fieldset>
+                <legend>💰 Saldo inicial do mês</legend>
+
+
+                <div class="valor">
+                    <h2 id="saldoInicial">R$ 0,00</h2>
+                </div>
+
+
+                <p>Valor disponível no início do mês</p>
+            </fieldset>
+
+
+            <!-- SALDO ATUAL -->
+            <fieldset>
+                <legend>💵 Saldo atual</legend>
+
+
+                <div class="valor">
+                    <h2 id="saldoAtual">R$ 0,00</h2>
+
+
+                    <button type="button" onclick="mostrarSaldo()"
+                    id="olho">👁️</button>
+                </div>
+
+
+                <p>Seu dinheiro disponível atualmente</p>
+            </fieldset>
+
+
+        </section>
+
+
+        <!-- NOVO GASTO -->
+        <section class="opcoes">
+
+
+            <h2>O que deseja fazer?</h2>
+
+
+            <div class="opcao">
+
+
+                <h3>💳 Novo gasto</h3>
+
+
+                <p>Cadastre suas compras, contas e despesas.</p>
+
+
+                <a href="novo gasto.html">
+                    <button>Adicionar novo gasto</button>
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+    <footer>
+
+
+        <nav>
+            <a href="index.html">🏠 Início</a> |
+            <a href="extrato.html">📋 Extrato</a> |
+            <a href="adicionar-gasto.html">➕ Adicionar</a> |
+            <a href="investimentos.html">📈 Caixinhas</a>
+        </nav>
+
+
+    </footer>
+
+    <script src="gastos.js"></script>
+
+
+</body>
+</html>
+
+

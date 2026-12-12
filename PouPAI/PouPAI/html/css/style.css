@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e7b9;
+    color: #1a191b;
+    padding: 20px;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #407744;
+    color: white;
+    padding: 30px 25px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+header h2 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+header p {
+    font-size: 14px;
+    color: #29352a;
+}
+
+/* ORGANIZAÇÃO PRINCIPAL */
+
+main {
+    max-width: 900px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-template-areas:
+        "saldoInicial saldoAtual"
+        "resumo extrato"
+        "lancamento lancamento";
+
+    gap: 20px;
+}
+
+/* POSIÇÃO DAS CAIXAS */
+
+/* Primeira seção: saldo inicial */
+main section:nth-of-type(1) {
+    grid-area: saldoInicial;
+}
+
+/* Segunda seção: saldo atual */
+main section:nth-of-type(2) {
+    grid-area: saldoAtual;
+}
+
+/* Terceira seção: resumo financeiro */
+main section:nth-of-type(3) {
+    grid-area: resumo;
+}
+
+/* Quarta seção: extrato recente */
+main section:nth-of-type(4) {
+    grid-area: extrato;
+}
+
+/* Quinta seção: novo lançamento */
+main section:nth-of-type(5) {
+    grid-area: lancamento;
+    width: 70%;
+    justify-self: center;
+    text-align: center;
+}
+
+/* CARTÕES */
+
+main section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    min-width: 0;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+
+section h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+/* FIELDSET */
+
+fieldset {
+    border: none;
+}
+
+legend {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #3b516e;
+}
+
+/* SALDOS */
+
+.saldo-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.saldo-container h1,
+.saldo-container h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+/* BOTÕES */
+
+button {
+    background-color: #754437;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #b15d46;
+}
+
+/* BOTÃO DE EDITAR E OLHO */
+
+.saldo-container button {
+    padding: 10px;
+    font-size: 18px;
+}
+
+/* ÁREA DE EDIÇÃO */
+
+#areaEditarSaldo {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* TEXTOS */
+
+p {
+    line-height: 1.5;
+    color: #666;
+    font-size: 14px;
+}
+
+/* EXTRATO RECENTE */
+
+#gastos-recentes {
+    background-color: #f2f6f4;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+a {
+    color: #407744;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* MENU INFERIOR */
+
+footer {
+    max-width: 900px;
+    margin: 30px auto 0;
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    font-size: 14px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    main section {
+        padding: 12px;
+    }
+
+    main section:nth-of-type(5) {
+        width: 90%;
+    }
+
+    header {
+        padding: 25px 20px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .saldo-container h1,
+    .saldo-container h2 {
+        font-size: 19px;
+    }
+
+    footer {
+        padding: 15px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}

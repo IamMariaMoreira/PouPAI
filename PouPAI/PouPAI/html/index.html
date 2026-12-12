@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>PoupaAí - Início</title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/Script.js" defer></script>
+</head>
+
+
+<body>
+
+
+    <header>
+        <h2>Olá!</h2>
+        <h1>PoupaAi</h1>
+        <p >Seu dinheiro organizado em um só lugar!</p>
+
+    </header>
+
+
+    <main>
+
+
+        <!-- SALDO INICIAL -->
+        <section>
+            <fieldset>
+                <legend>💰 Saldo inicial do mês</legend>
+
+
+                <div class="saldo-container">
+                    <h2 id="saldoInicial">R$ 0,00</h2>
+
+
+                    <button type="button" onclick="editarSaldoInicial()">
+                        ✏️
+                    </button>
+                </div>
+
+
+                <div id="areaEditarSaldo" style="display: none;">
+
+
+                    <label for="novoSaldo">Digite seu saldo inicial:</label>
+
+
+                    <input type="number" id="novoSaldo"
+                    min="0" step="0.01" placeholder="Ex: 1500.00">
+
+
+                    <button type="button" onclick="salvarSaldoInicial()">
+                        Salvar
+                    </button>
+
+
+                    <button type="button" onclick="cancelarEdicao()">
+                        Cancelar
+                    </button>
+
+
+                </div>
+
+
+                <p>Valor disponível no início do mês</p>
+            </fieldset>
+        </section>
+
+
+        <br>
+
+
+        <!-- SALDO ATUAL -->
+        <section>
+            <fieldset>
+                <legend>💵 Saldo atual</legend>
+
+
+                <div class="saldo-container">
+                    <h1 id="saldo">R$ 0,00</h1>
+
+
+                    <button type="button" id="olho" onclick="mostrarSaldo()">
+                        👁️
+                    </button>
+                </div>
+
+
+                <p>Seu saldo disponível</p>
+            </fieldset>
+        </section>
+
+
+        <br>
+
+
+        <!-- RESUMO -->
+        <section>
+            <h2>📊 Resumo financeiro</h2>
+
+
+            <fieldset>
+                <legend>Despesas cadastradas</legend>
+
+
+                <h2 id="total-gastos">R$ 0,00</h2>
+
+
+                <p>Total de gastos registrados</p>
+            </fieldset>
+        </section>
+
+
+        <br>
+
+
+        <!-- EXTRATO RECENTE -->
+        <section>
+
+
+            <h2>📋 Extrato recente</h2>
+
+
+            <div id="gastos-recentes">
+                <p>Nenhum gasto cadastrado.</p>
+            </div>
+
+
+            <br>
+
+
+            <a href="extrato.html">
+                Ver extrato completo →
+            </a>
+
+
+        </section>
+
+
+        <br>
+
+
+        <!-- ADICIONAR GASTO -->
+        <section>
+
+
+            <fieldset>
+                <legend>➕ Novo lançamento</legend>
+
+
+                <p>Deseja cadastrar uma nova despesa?</p>
+
+
+                <a href="adicionar-gasto.html">
+                    <button>Adicionar gasto</button>
+                </a>
+
+
+            </fieldset>
+
+
+        </section>
+
+
+    </main>
+
+
+    <br>
+
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <footer>
+
+
+        <nav>
+            <a href="index.html">🏠 Início</a> |
+            <a href="extrato.html">📋 Extrato</a> |
+            <a href="adicionar-gasto.html">➕ Adicionar</a> |
+            <a href="investimentos.html">📈 Investimentos</a>
+        </nav>
+
+
+    </footer>
+
+
+</body>
+</html>
+
+

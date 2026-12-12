@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PoupaAí - Extrato</title>
+
+    <link rel="stylesheet" href="css/extrato.css">
+<script src="js/novo-gasto.js" defer></script>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>📋 Meu Extrato</h1>
+        <p>Acompanhe e organize seus gastos.</p>
+    </header>
+
+    <main>
+
+        <!-- TOTAL DE GASTOS -->
+        <section class="resumo-extrato">
+
+            <fieldset>
+                <legend>💵 Total de gastos</legend>
+
+                <h2 id="total-periodo">R$ 0,00</h2>
+
+                <p>Total das suas despesas cadastradas.</p>
+            </fieldset>
+
+        </section>
+
+        <br>
+
+        <!-- LISTA DE GASTOS -->
+        <section class="lista-extrato">
+
+            <h2>💰 Meus gastos</h2>
+
+            <div id="lista-gastos">
+
+                <p>Você ainda não possui gastos cadastrados.</p>
+
+            </div>
+
+        </section>
+
+        <!-- MODELO DE CADA GASTO -->
+        <template id="modeloGasto">
+
+            <div class="item-gasto">
+
+                <h3 class="nome-gasto">Nome do gasto</h3>
+
+                <p class="data-gasto">Data: 00/00/0000</p>
+
+                <p class="categoria-gasto">Categoria: Outros</p>
+
+                <p class="valor-gasto">Valor: R$ 0,00</p>
+
+                <div class="acoes-gasto">
+
+                    <button type="button" class="editar-gasto">
+                        ✏️ Editar
+                    </button>
+
+                    <button type="button" class="excluir-gasto">
+                        🗑️ Excluir
+                    </button>
+
+                </div>
+
+            </div>
+
+        </template>
+
+        <br>
+
+        <!-- GRÁFICOS -->
+        <section class="graficos">
+
+            <h2>📊 Gráfico de gastos</h2>
+
+            <p>Visualize suas despesas por período.</p>
+
+            <div class="filtros-grafico">
+
+                <button type="button">Mensal</button>
+
+        
+
+            </div>
+
+            <br>
+
+            <div id="area-grafico">
+
+                <p>O gráfico dos seus gastos será exibido aqui.</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <br>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <nav>
+
+            <a href="index.html">🏠 Início</a>
+
+            <a href="extrato.html">📋 Extrato</a>
+
+            <a href="adicionar-gasto.html">➕ Adicionar</a>
+
+            <a href="investimentos.html">📈 Investimentos</a>
+
+        </nav>
+
+    </footer>
+
+</body>
+
+</html>
